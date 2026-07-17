@@ -12,7 +12,6 @@ This is the dashboard you see first when you launch Karanda. From here you can l
 The icons in the middle of the home screen take you straight to these features:
 
 - [Ship Upgrading](/features/ship-upgrading/) — Calculate the materials needed to upgrade your ship and track your stock.
-- [News](/features/news/) — Check official BDO notices, updates, and events, and get real-time notifications.
 - [Lightstone Combination](/features/lightstone-combination/) — Search lightstone combinations for the effect you want.
 - [Bartering](/features/bartering/) — Calculate parley consumption and trade good weight for bartering.
 - [Shutdown Scheduler](/features/shutdown-scheduler/) <Badge type="warning" text="Windows only" /> — Schedule your PC to shut down automatically at a set time.
@@ -21,7 +20,7 @@ The icons in the middle of the home screen take you straight to these features:
 - [World Boss](/features/world-boss/) — Check the world boss spawn timetable and get near-spawn alerts.
 - [In-game Overlay](/features/overlay/) <Badge type="warning" text="Windows only" /> — Overlay the clock, world boss info, party recruitment, and more on top of your game screen.
 
-[Login](/features/auth/), [Party Finder](/features/party-finder/), and [Broadcast Widgets](/features/broadcast-widgets/) don't have a home screen icon — you use them by visiting their pages directly.
+[Login](/features/auth/), [News](/features/news/), [Party Finder](/features/party-finder/), and [Broadcast Widgets](/features/broadcast-widgets/) don't have a home screen icon — you use them by visiting their pages directly. (News has no icon, but a summary of it still appears right on the home screen, as below.)
 
 ## How to use the home screen
 

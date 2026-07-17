@@ -44,6 +44,7 @@ Customize the app's theme, font, region, notifications, and Windows behavior.
 - "Support Karanda": how to support the project
 - "Change Log": update history by version
 - "App Info": current version and other app details
+- "Operation Log": a chronological view of the app's recent internal activity. It's handy to screenshot and send along when reporting a bug or describing an issue.
 
 ## Good to know
 

@@ -12,7 +12,6 @@ Karanda를 실행하면 가장 먼저 보이는 대시보드예요. 로그인부
 홈 화면 가운데에는 아래 기능들로 바로 이동할 수 있는 아이콘이 나열돼요.
 
 - [배 강화](/ko/features/ship-upgrading/) — 선박 강화에 필요한 재료 수량을 계산하고 보유 재고를 관리해요.
-- [뉴스](/ko/features/news/) — 검은사막 공식 공지·업데이트·이벤트를 확인하고 실시간 알림을 받아요.
 - [라이트스톤 조합](/ko/features/lightstone-combination/) — 원하는 효과를 가진 라이트스톤 조합을 검색해요.
 - [물물교환](/ko/features/bartering/) — 물물교환에 필요한 파레이 소모량과 교역품 무게를 계산해요.
 - [예약 종료](/ko/features/shutdown-scheduler/) <Badge type="warning" text="Windows 전용" /> — 지정한 시각에 컴퓨터가 자동으로 꺼지도록 예약해요.
@@ -21,7 +20,7 @@ Karanda를 실행하면 가장 먼저 보이는 대시보드예요. 로그인부
 - [월드보스](/ko/features/world-boss/) — 월드보스 출현 시간표를 확인하고 출현 임박 알림을 받아요.
 - [인게임 오버레이](/ko/features/overlay/) <Badge type="warning" text="Windows 전용" /> — 게임 화면 위에 시계·월드보스·파티 모집 등의 정보를 겹쳐서 보여줘요.
 
-이 외에도 [로그인](/ko/features/auth/)/[파티 찾기](/ko/features/party-finder/)/[방송 위젯](/ko/features/broadcast-widgets/) 기능은 홈 화면 아이콘 없이 각 페이지에 직접 접속해서 사용해요.
+이 외에도 [로그인](/ko/features/auth/), [뉴스](/ko/features/news/), [파티 찾기](/ko/features/party-finder/), [방송 위젯](/ko/features/broadcast-widgets/) 기능은 홈 화면 아이콘 없이 각 페이지에 직접 접속해서 사용해요. (뉴스는 아이콘은 없지만, 아래처럼 홈 화면 자체에 소식 요약이 표시돼요.)
 
 ## 홈 화면 사용법
 
