@@ -4,8 +4,32 @@
     {
       "name": "docs-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "docs:dev"],
+      "runtimeArgs": [
+        "run",
+        "docs:dev"
+      ],
       "port": 8080
+    },
+    {
+      "name": "karanda-server-dev",
+      "runtimeExecutable": "E:\\Github\\KarandaServer\\gradlew.bat",
+      "runtimeArgs": [
+        "-p",
+        "E:\\Github\\KarandaServer",
+        "bootRun",
+        "--args=--spring.profiles.active=develop"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "karanda-web",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-Command",
+        "Set-Location 'E:\\Github\\Karanda'; flutter run -d web-server --web-port 8082 --web-hostname localhost"
+      ],
+      "port": 8082
     }
   ]
 }

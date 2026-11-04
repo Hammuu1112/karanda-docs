@@ -16,7 +16,7 @@ Karanda를 실행하면 가장 먼저 보이는 대시보드예요. 로그인부
 - [물물교환](/ko/features/bartering/) — 물물교환에 필요한 파레이 소모량과 교역품 무게를 계산해요.
 - [예약 종료](/ko/features/shutdown-scheduler/) <Badge type="warning" text="Windows 전용" /> — 지정한 시각에 컴퓨터가 자동으로 꺼지도록 예약해요.
 - [색 카운터](/ko/features/color-counter/) — 인게임에서 색상 개수를 셀 때 쓰는 간단한 도구예요.
-- [거래소 시세](/ko/features/trade-market/) — 아이템 시세를 검색하고, 등록 대기 목록과 자주 쓰는 프리셋을 실시간으로 확인해요.
+- [거래소 시세](/ko/features/trade-market/) — 아이템 시세를 검색하고, 등록 대기 목록을 실시간으로 확인하고, 템플릿으로 단가·총액·차익을 계산해요.
 - [월드보스](/ko/features/world-boss/) — 월드보스 출현 시간표를 확인하고 출현 임박 알림을 받아요.
 - [인게임 오버레이](/ko/features/overlay/) <Badge type="warning" text="Windows 전용" /> — 게임 화면 위에 시계·월드보스·파티 모집 등의 정보를 겹쳐서 보여줘요.
 

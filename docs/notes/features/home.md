@@ -16,7 +16,7 @@ The icons in the middle of the home screen take you straight to these features:
 - [Bartering](/features/bartering/) — Calculate parley consumption and trade good weight for bartering.
 - [Shutdown Scheduler](/features/shutdown-scheduler/) <Badge type="warning" text="Windows only" /> — Schedule your PC to shut down automatically at a set time.
 - [Color Counter](/features/color-counter/) — A simple tool for counting colors while playing.
-- [Trade Market](/features/trade-market/) — Search item prices and check the real-time waiting list and popular presets.
+- [Trade Market](/features/trade-market/) — Search item prices, watch the live waiting list, and use templates to work out unit prices, totals, and profit.
 - [World Boss](/features/world-boss/) — Check the world boss spawn timetable and get near-spawn alerts.
 - [In-game Overlay](/features/overlay/) <Badge type="warning" text="Windows only" /> — Overlay the clock, world boss info, party recruitment, and more on top of your game screen.
 
